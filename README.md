@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/2de3ddaa-054b-499a-b9d8-c6c958d2e6c7
 
 An audit department knew its jobs ran late, but nobody could say why. I interviewed every role, mapped the whole job across three business units, and tested 118 pain points against about 2,500 job records. The finding: fieldwork takes a median of 6 days, while the whole job takes 80. The result was a clickable process map and a Phase 1 proposal for automation.
 
-[![Watch the 1:30 walkthrough](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
+https://github.com/user-attachments/assets/6faeedaf-4dda-412a-98d5-36445c40257f
 
 **[Read the case study](https://audit-workflow-case-study.pages.dev/)** · [Try the demo explorer](https://audit-workflow-case-study.pages.dev/demo/) (invented firm) · [User guide](https://github.com/trisglenanne9/audit-workflow-case-study/blob/main/docs/GUIDE.md)
 
