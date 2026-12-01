@@ -16,8 +16,6 @@ An audit department knew its jobs ran late, but nobody could say why. I intervie
 
 [![Watch the 1:30 walkthrough](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
 
-https://github.com/user-attachments/assets/6faeedaf-4dda-412a-98d5-36445c40257f
-
 **[Read the case study](https://audit-workflow-case-study.pages.dev/)** · [Try the demo explorer](https://audit-workflow-case-study.pages.dev/demo/) (invented firm) · [User guide](https://github.com/trisglenanne9/audit-workflow-case-study/blob/main/docs/GUIDE.md)
 
 ### [CoE Dashboard](https://github.com/trisglenanne9/coe-dashboard)
