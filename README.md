@@ -18,13 +18,13 @@ I was asked to document an audit department's whole workflow, because management
 
 **[Read the case study](https://audit-workflow-case-study.pages.dev/)** · [Try the demo explorer](https://audit-workflow-case-study.pages.dev/demo/) (invented firm) · [User guide](https://github.com/trisglenanne9/audit-workflow-case-study/blob/main/docs/GUIDE.md)
 
-### [CoE Dashboard](https://github.com/trisglenanne9/coe-dashboard)
+### [Billing & Collection Dashboard](https://github.com/trisglenanne9/billing-collection-dashboard)
 
 Billing and collection for an accounting firm's leadership, built entirely on the Microsoft 365 and Azure the firm already has. Finance's 30 or so spreadsheets stay on SharePoint and are only ever read. The figures and comments sit in a locked store in the firm's own Azure, and leaders open the dashboard with their company login. Comments become action items with automatic email reminders. No new licences, close to zero running cost, and 150 of 150 figures matched the old Power BI report at go-live.
 
-**[Try the demo](https://trisglenanne9.github.io/coe-dashboard/)** (made-up data) · [How it works](https://github.com/trisglenanne9/coe-dashboard#how-it-works) · [User guide](https://github.com/trisglenanne9/coe-dashboard/blob/main/docs/GUIDE.md)
+**[Try the demo](https://trisglenanne9.github.io/billing-collection-dashboard/)** (made-up data) · [How it works](https://github.com/trisglenanne9/billing-collection-dashboard#how-it-works) · [User guide](https://github.com/trisglenanne9/billing-collection-dashboard/blob/main/docs/GUIDE.md)
 
-[![How the CoE Dashboard is built](https://raw.githubusercontent.com/trisglenanne9/coe-dashboard/main/docs/images/architecture-overview.svg)](https://github.com/trisglenanne9/coe-dashboard#how-it-works)
+[![How the Billing & Collection Dashboard is built](https://raw.githubusercontent.com/trisglenanne9/billing-collection-dashboard/main/docs/images/architecture-overview.svg)](https://github.com/trisglenanne9/billing-collection-dashboard#how-it-works)
 
 ### [3 Ons Dashboard](https://github.com/trisglenanne9/3ons-dashboard)
 
