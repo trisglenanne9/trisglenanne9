@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/2de3ddaa-054b-499a-b9d8-c6c958d2e6c7
 
 I was asked to document an audit department's whole workflow, because management could not see how a job moved from start to finish or why so many ran late. I interviewed every role, mapped the work across three business units, and checked 118 problems raised by staff against a full year of the department's own job records. The finding: most of a job's time is spent waiting, on the client or between teams, not doing audit work. The result was a clickable process map and a proposal for the first phase of automation.
 
-[![Watch the 1:30 walkthrough](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
+[![Watch the 1:10 walkthrough](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
 
 **[Read the case study](https://audit-workflow-case-study.pages.dev/)** · [Try the demo explorer](https://audit-workflow-case-study.pages.dev/demo/) (invented firm) · [User guide](https://github.com/trisglenanne9/audit-workflow-case-study/blob/main/docs/GUIDE.md)
 
