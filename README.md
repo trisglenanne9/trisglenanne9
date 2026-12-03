@@ -4,7 +4,7 @@ I build data and automation tools for accounting and finance teams: dashboards, 
 
 ### [InnVa](https://github.com/trisglenanne9/innva)
 
-Supplier invoices, receipts and expense claims for an accounting firm in Malaysia, read by AI, checked by people and posted into AutoCount Accounting 2.2, for many client companies from one screen. The app matches the supplier, suggests the account for every line, and stops the quiet mistakes, such as an invoice keyed twice, before they reach the books. In production since September 2026, posting into five client books.
+A data entry app for an accounting firm in Malaysia. It reads the invoices clients send in, from their suppliers and to their customers, and a person checks each one before the app posts it into that client's books in AutoCount. In use since September 2026.
 
 https://github.com/user-attachments/assets/2de3ddaa-054b-499a-b9d8-c6c958d2e6c7
 
