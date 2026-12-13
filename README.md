@@ -4,9 +4,9 @@ I build data and automation tools for accounting and finance teams: dashboards, 
 
 ### [InnVa](https://github.com/trisglenanne9/innva)
 
-A data entry app for an accounting firm in Malaysia. It reads the invoices clients send in, from their suppliers and to their customers, and a person checks each one before the app posts it into that client's books in AutoCount. In use since September 2026.
+A data entry web app for an accounting firm in Malaysia. It reads the paperwork the firm's clients send in, a person checks each document, and the app enters it into that client's accounting software, AutoCount. It is built as a hosted web app, with a small service beside AutoCount that only ever calls out. In use since September 2026.
 
-https://github.com/user-attachments/assets/2de3ddaa-054b-499a-b9d8-c6c958d2e6c7
+[![Cover: A month of clients' paperwork, entered for you and checked by people. Click to watch the 1:29 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/innva/main/docs/images/video-cover.png)](https://trisglenanne9.github.io/innva/video.mp4)
 
 **[Click through the app](https://trisglenanne9.github.io/innva/)** (made-up data) · [Architecture](https://github.com/trisglenanne9/innva/blob/main/docs/ARCHITECTURE.md) · [Operations guide](https://github.com/trisglenanne9/innva/blob/main/docs/GUIDE.md)
 
