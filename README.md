@@ -20,11 +20,12 @@ I was asked to document an audit department's whole workflow, because management
 
 ### [Billing & Collection Dashboard](https://github.com/trisglenanne9/billing-collection-dashboard)
 
-Billing and collection for an accounting firm's leadership, built entirely on the Microsoft 365 and Azure the firm already has. Finance's 30 or so spreadsheets stay on SharePoint and are only ever read. The figures and comments sit in a locked store in the firm's own Azure, and leaders open the dashboard with their company login. Comments become action items with automatic email reminders. No new licences, close to zero running cost, and 150 of 150 figures matched the old Power BI report at go-live.
+A hosted, shared dashboard for an accounting firm's leadership, built entirely on the Microsoft 365 and Azure the firm already has, so no one's computer has to be switched on to run it. Finance's 30 or so spreadsheets stay on SharePoint and are only ever read; the old Power BI report's logic and metrics were rebuilt one for one, with the few mistakes found fixed. The figures and comments sit in one private store that everyone shares, and only people with a company login can open it. Comments become action items with automatic email reminders. No new licences, close to zero running cost.
+
+[![Cover: How a long report became a shared, hosted dashboard. Click to watch the 1:29 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/billing-collection-dashboard/main/docs/images/video-cover.png)](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)
 
 **[Try the demo](https://trisglenanne9.github.io/billing-collection-dashboard/)** (made-up data) · [How it works](https://github.com/trisglenanne9/billing-collection-dashboard#how-it-works) · [User guide](https://github.com/trisglenanne9/billing-collection-dashboard/blob/main/docs/GUIDE.md)
 
-[![How the Billing & Collection Dashboard is built](https://raw.githubusercontent.com/trisglenanne9/billing-collection-dashboard/main/docs/images/architecture-overview.svg)](https://github.com/trisglenanne9/billing-collection-dashboard#how-it-works)
 
 ### [Job Performance Dashboard](https://github.com/trisglenanne9/job-performance-dashboard)
 
