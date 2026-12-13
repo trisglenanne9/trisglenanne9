@@ -26,13 +26,13 @@ Billing and collection for an accounting firm's leadership, built entirely on th
 
 [![How the Billing & Collection Dashboard is built](https://raw.githubusercontent.com/trisglenanne9/billing-collection-dashboard/main/docs/images/architecture-overview.svg)](https://github.com/trisglenanne9/billing-collection-dashboard#how-it-works)
 
-### [3 Ons Dashboard](https://github.com/trisglenanne9/3ons-dashboard)
+### [Job Performance Dashboard](https://github.com/trisglenanne9/job-performance-dashboard)
 
 On time, on budget and on point for an accounting firm's audit and tax jobs. It replaced a Power BI report: 29 sources the teams already keep are read, never changed, and one Python engine on Azure Functions rebuilds every figure on Refresh. Click any slice or team and every chart follows, down to the client; a warning appears when a source file fails or moves. Job statuses matched the old report 100% before go-live.
 
-**[Try the demo](https://trisglenanne9.github.io/3ons-dashboard/)** (made-up data) · [How it's built](https://github.com/trisglenanne9/3ons-dashboard/blob/main/docs/ARCHITECTURE.md) · [User guide](https://github.com/trisglenanne9/3ons-dashboard/blob/main/docs/GUIDE.md)
+**[Try the demo](https://trisglenanne9.github.io/job-performance-dashboard/)** (made-up data) · [How it's built](https://github.com/trisglenanne9/job-performance-dashboard/blob/main/docs/ARCHITECTURE.md) · [User guide](https://github.com/trisglenanne9/job-performance-dashboard/blob/main/docs/GUIDE.md)
 
-[![Clicking a slice filters every chart, then a team opens to its clients](https://raw.githubusercontent.com/trisglenanne9/3ons-dashboard/main/docs/images/demo.gif)](https://github.com/trisglenanne9/3ons-dashboard)
+[![Clicking a slice filters every chart, then a team opens to its clients](https://raw.githubusercontent.com/trisglenanne9/job-performance-dashboard/main/docs/images/demo.gif)](https://github.com/trisglenanne9/job-performance-dashboard)
 
 ### [AutoCount Bridge](https://github.com/trisglenanne9/autocount-bridge)
 
