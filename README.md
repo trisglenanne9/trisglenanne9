@@ -12,9 +12,9 @@ A data entry web app for an accounting firm in Malaysia. It reads the paperwork 
 
 ### [Audit Workflow Case Study](https://github.com/trisglenanne9/audit-workflow-case-study)
 
-I was asked to document an audit department's whole workflow, because management could not see how a job moved from start to finish or why so many ran late. I interviewed every role, mapped the work across three business units, and checked 118 problems raised by staff against a full year of the department's own job records. The finding: most of a job's time is spent waiting, on the client or between teams, not doing audit work. The result was a clickable process map and a proposal for the first phase of automation.
+I was asked to document an audit department's whole workflow, because management could not see how a job moved from start to finish or why so many ran late. I interviewed every role, mapped the work across three business units, and checked each problem staff raised against a full year of the department's own job records. The finding: most late jobs lost their time outside the audit work itself, before the job started or in review. The result was a clickable process map and a proposal for the first phase of automation.
 
-[![Watch the 1:10 walkthrough](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
+[![Cover: Mapping an audit practice, end to end. Click to watch the 1:15 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/audit-workflow-case-study/main/docs/images/video-cover.png)](https://audit-workflow-case-study.pages.dev/media/walkthrough.mp4)
 
 **[Read the case study](https://audit-workflow-case-study.pages.dev/)** · [Try the demo explorer](https://audit-workflow-case-study.pages.dev/demo/) (invented firm) · [User guide](https://github.com/trisglenanne9/audit-workflow-case-study/blob/main/docs/GUIDE.md)
 
@@ -29,16 +29,32 @@ A hosted, shared dashboard for an accounting firm's leadership, built entirely o
 
 ### [Job Performance Dashboard](https://github.com/trisglenanne9/job-performance-dashboard)
 
-On time, on budget and on point for an accounting firm's audit and tax jobs. It replaced a Power BI report: 29 sources the teams already keep are read, never changed, and one Python engine on Azure Functions rebuilds every figure on Refresh. Click any slice or team and every chart follows, down to the client; a warning appears when a source file fails or moves. Job statuses matched the old report 100% before go-live.
+A hosted, shared dashboard that shows whether an accounting firm's audit and tax jobs are on time, on budget and checked for quality. It replaced a Power BI report that needed a licence for every viewer. About 30 files the teams already keep stay where they are and are only ever read; one Python engine on Azure rebuilds every figure when someone presses Refresh, using the old report's rules, written once in code. Only people with a company sign-in can open it, and the page names any source file that fails or moves. In use since June 2026.
+
+[![Cover: Is every job on time, within budget and checked for quality? Click to watch the 1:29 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/job-performance-dashboard/main/docs/images/video-cover.png)](https://trisglenanne9.github.io/job-performance-dashboard/video.mp4)
 
 **[Try the demo](https://trisglenanne9.github.io/job-performance-dashboard/)** (made-up data) · [How it's built](https://github.com/trisglenanne9/job-performance-dashboard/blob/main/docs/ARCHITECTURE.md) · [User guide](https://github.com/trisglenanne9/job-performance-dashboard/blob/main/docs/GUIDE.md)
 
-[![Clicking a slice filters every chart, then a team opens to its clients](https://raw.githubusercontent.com/trisglenanne9/job-performance-dashboard/main/docs/images/demo.gif)](https://github.com/trisglenanne9/job-performance-dashboard)
+### [SME Quote Dashboard](https://github.com/trisglenanne9/sme-quote-dashboard)
+
+A hosted dashboard for an advisory group's sales and finance teams: quotes, accepted work, invoices and payments across its five companies. It replaced a shared Excel workbook that only one person could refresh, by hand. The team's files stay on SharePoint and are only ever read, and the workbook's 16 steps were rewritten in Python one by one, so its logic carries over. Now anyone with a company login can press Refresh, and everyone sees the same figures.
+
+[![Cover: Same Excel files. No manual refresh. Click to watch the 1:25 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/sme-quote-dashboard/main/docs/images/video-cover.png)](https://trisglenanne9.github.io/sme-quote-dashboard/video.mp4)
+
+**[Try the demo](https://trisglenanne9.github.io/sme-quote-dashboard/)** (made-up data) · [How it works](https://github.com/trisglenanne9/sme-quote-dashboard#how-it-works) · [User guide](https://github.com/trisglenanne9/sme-quote-dashboard/blob/main/docs/GUIDE.md)
+
+### [SME Quote Web App](https://github.com/trisglenanne9/sme-quote-webapp)
+
+A secure Azure web app that replaced a business development team's Power BI report. Only the report's builder could refresh it, so everyone else had to ask and wait. Now any member of staff can press Refresh and have new figures in about a minute, and only company accounts can sign in. Every number is rebuilt from the old report's rules, and each card shows its formula on the page. In use since May 2026.
+
+[![Cover: A Power BI report rebuilt as a secure Azure web app. Click to watch the 1:28 walkthrough.](https://raw.githubusercontent.com/trisglenanne9/sme-quote-webapp/main/docs/images/video-cover.png)](https://trisglenanne9.github.io/sme-quote-webapp/video.mp4)
+
+**[Try the demo](https://trisglenanne9.github.io/sme-quote-webapp/)** (made-up data) · [How it works](https://github.com/trisglenanne9/sme-quote-webapp#how-it-works) · [User guide](https://github.com/trisglenanne9/sme-quote-webapp/blob/main/docs/GUIDE.md)
 
 ### [AutoCount Bridge](https://github.com/trisglenanne9/autocount-bridge)
 
-An outbound-only C# bridge that turns the AutoCount Accounting 2.2 desktop SDK into a safe job worker for a web app.
+The small C# service behind InnVa that enters documents into AutoCount. AutoCount Accounting 2.2 is desktop software with no web API, so the bridge runs beside it as a safe job worker and only ever calls out to the web app: nothing from the internet can reach the accounting server.
 
 ## Tools
 
-Python · pandas · Azure Functions · Azure Static Web Apps · Azure Blob and Table Storage · Microsoft Graph · JavaScript · Chart.js · C# · GitLab CI
+Python · pandas · Node.js · Azure Functions · Azure Static Web Apps · Azure Blob and Table Storage · Microsoft Graph · Microsoft Entra ID · JavaScript · Chart.js · SQLite · C# · GitLab CI
